@@ -2213,7 +2213,7 @@ nav {
     overflow: hidden;
     background: var(--bg-card);
     border: 1px solid var(--border-glass);
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 19 / 9;
     cursor: pointer;
     transition: var(--transition-normal);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
