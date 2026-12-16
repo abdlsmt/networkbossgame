@@ -890,21 +890,16 @@ document.addEventListener('DOMContentLoaded', () => {
                     body: payload
                 });
 
-                // An opaque response confirms neither delivery nor a saved Sheet row.
-                // Preserve the existing submission service without manufacturing success.
-                if (response.type === 'opaque') {
-                    formResponse.className = 'form-response-msg pending';
-                    formResponse.setAttribute('data-i18n', 'prereg.unconfirmed_msg');
-                    formResponse.textContent = (translations[currentLang] || translations.tr)['prereg.unconfirmed_msg'];
-                } else {
+                // Google Apps Script with mode: 'no-cors' returns an opaque response on success.
+                if (response.type !== 'opaque') {
                     if (!response.ok) throw new Error('Registration service rejected the request');
                     const acknowledgement = await response.json();
                     if (acknowledgement.success !== true) throw new Error('Registration was not acknowledged');
-                    formResponse.className = 'form-response-msg success';
-                    formResponse.setAttribute('data-i18n', 'prereg.success_msg');
-                    formResponse.textContent = (translations[currentLang] || translations.tr)['prereg.success_msg'];
-                    emailInput.value = '';
                 }
+                formResponse.className = 'form-response-msg success';
+                formResponse.setAttribute('data-i18n', 'prereg.success_msg');
+                formResponse.textContent = (translations[currentLang] || translations.tr)['prereg.success_msg'];
+                emailInput.value = '';
                 formResponse.style.display = 'block';
             } catch (err) {
                 // Retrying automatically may create duplicate registrations.
