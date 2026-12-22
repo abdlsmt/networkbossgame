@@ -77,7 +77,8 @@
 
     <section id="sec-tr">
       <h1>Gizlilik Politikası</h1>
-      <div class="updated">Son Güncelleme: 27 Kasım 2026</div>
+      <p><a href="#hesap-silme">Hesap ve veri silme talebi</a></p>
+      <div class="updated">Son Güncelleme: 22 Aralık 2026</div>
       <p>
         Bu Gizlilik Politikası, <strong>Respecode</strong> ("Geliştirici") tarafından sunulan
         <strong>Network Boss: Telekom Tycoon</strong> ("Uygulama") mobil oyununun kullanıcı verilerini nasıl işlediğini açıklar.
@@ -85,10 +86,10 @@
 
       <h2>1. Toplanan ve İşlenen Veriler</h2>
       <ul>
-        <li><strong>Reklam Kimliği ve Cihaz Bilgileri:</strong> İsteğe bağlı ödüllü reklamların sunulması, sıklık sınırlarının korunması ve reklam performansının ölçülmesi için Google Reklam Kimliği (AAID/GAID), IP adresi (yaklaşık konum) ve cihaz bilgileri üçüncü taraf reklam sağlayıcıları (Unity LevelPlay / Unity Ads) tarafından işlenebilir. Avrupa Ekonomik Alanı (AEA) ve Birleşik Krallık kullanıcılarından ilk açılışta rıza istenir; tercih oyun içi Ayarlar menüsünden her zaman değiştirilebilir.</li>
-        <li><strong>Satın Alma Geçmişi:</strong> Uygulama içi satın alımların (Bit paketleri ve şirket paketleri) teslim edilmesi ve çift teslimatın önlenmesi amacıyla Google Play üzerinden alınan işlem kimlikleri ve ürün bilgileri işlenir. Ödeme ve kart bilgileri Geliştirici tarafından toplanmaz ve saklanmaz; ödemeler doğrudan Google Play tarafından işlenir.</li>
-        <li><strong>Bulut Kayıt ve Hesap Bilgileri:</strong> İsteğe bağlı bulut kayıt özelliğini kullandığınızda anonim oyuncu kimliğiniz (Unity Authentication) ve isteğe bağlı olarak bağladığınız Google Play Games hesap kimliğiniz ile oyun kayıt veriniz (Unity Cloud Save) senkronizasyon amacıyla saklanır.</li>
-        <li><strong>Çökme Raporları ve Tanılama:</strong> Uygulama hatalarını tespit etmek ve kararlılığı iyileştirmek için anonim çökme günlükleri ve teknik tanılama verileri (Unity Cloud Diagnostics) toplanabilir.</li>
+        <li><strong>Ödüllü Reklam Verileri:</strong> Unity LevelPlay, ironSource Ads ve Unity Ads, Google Reklam Kimliği (AAID/GAID), IP adresi, yaklaşık konum, cihaz bilgileri, reklam etkileşimleri ve teknik tanılama verilerini işleyebilir. Bu veriler reklam sunumu, sıklık sınırları, ölçüm ve dolandırıcılığı önleme için kullanılabilir. Android’de reklam tercihiniz ilk kez sorulduğunda seçiminiz reklam sağlayıcısına iletilir. Kişiselleştirmeyi reddettiğinizde isteğe bağlı reklamlar sunulmaya devam edebilir. Tercihinizi Ayarlar’dan değiştirebilirsiniz.</li>
+        <li><strong>Satın Alma Geçmişi:</strong> Google Play ürün ve işlem bilgileri, uygulama içi satın alımları sunucu üzerinden doğrulamak, çift teslimatı önlemek, kalıcı hakları geri yüklemek ve iade/iptal durumlarını izlemek için işlenir. Sunucu doğrulama hizmetimiz (Cloudflare Workers), yalnızca Unity oyuncu oturumunu, rastgele oluşturulmuş opak hesap bağını, uygulama kurulum kimliğini, ürün kimliğini, sipariş numarasını ve satın alma belirtecinin tek yönlü kriptografik özetini işler. Unity In-App Purchasing, satın alma sürecindeki olayları hizmeti işletmek ve performansını ölçmek için işler. Bu olaylar makbuz bilgilerini, cihaz ve kurulum bilgilerini ve varsa Unity oyuncu kimliğini içerebilir. Unity, bağlantının IP adresinden yaklaşık ülke bilgisini çıkarabilir. Ödeme doğrudan Google Play tarafından işlenir. Geliştirici kart bilgilerinizi toplamaz veya saklamaz.</li>
+        <li><strong>Bulut Kayıt ve Hesap Bilgileri:</strong> Oyun çevrimiçi açıldığında Unity Authentication ile anonim bir oyun hesabı oluşturabilir veya mevcut hesabı açabilir. Unity Authentication ve Unity Cloud Save, oturum açma ve kayıt eşitleme sırasında oyuncu kimliğinizi ve IP adresinizi işleyebilir. Google Play Games bağlantısı kullanılabilir olduğunda, hesabınızı eşleştirmek ve uygulamada göstermek için Play Games oyuncu kimliğiniz ve görünen adınız işlenebilir. Bulut kaydı oyun ilerlemesini, şirket bilgilerini, kalıcı hakları ve teslim edilen satın alımların işlem kimliklerini içerebilir.</li>
+        <li><strong>Tanılama:</strong> Unity Diagnostics, oyundaki çökmeleri, hataları ve yanıt vermeme sorunlarını incelemek için kuruluma özel kimlik, hata günlükleri, teknik cihaz bilgileri ve performans verilerini işleyebilir. Unity, bu hizmetteki kişisel verileri varsayılan olarak 90 gün saklar.</li>
         <li><strong>Yerel Oyun Kaydı ve Tercihler:</strong> İlerlemeniz, dil, ses ve bildirim tercihleriniz cihazınızda yerel olarak saklanır.</li>
       </ul>
 
@@ -100,19 +101,23 @@
         <li>Hataların giderilmesi ve uygulama kararlılığının artırılması</li>
       </ul>
 
-      <h2>3. Hesap ve Veri Silme</h2>
+      <h2 id="hesap-silme">3. Hesap ve Veri Silme</h2>
       <p>
-        Bulut hesabınızı ve ilişkili sunucu verilerinizi istediğiniz zaman oyun içindeki
-        <strong>Ayarlar &rarr; Hesabımı ve verilerimi sil</strong> seçeneğinden kalıcı olarak silebilirsiniz.
+        Oyun hesabınızı ve bulut kaydınızı oyun içindeki
+        <strong>Ayarlar &rarr; Hesap ve Veriler &rarr; Sil</strong> seçeneğinden kalıcı olarak silebilirsiniz.
+        Yerel ilerleme cihazınızda kalır. Bu işlem Google hesabınızı veya Google Play sipariş geçmişinizi etkilemez.
       </p>
-
+      <p>Önce bulut kaydı ve içindeki satın alma işlem kimlikleri, ardından Unity oyun hesabı silinir. Bağlantı kesilirse tekrar çevrimiçi olduğunuzda aynı cihazdan silmeyi yeniden deneyin. Cihazdaki kayıt, yerel yedekler ve tercihler ayrı tutulur. Android uygulama verilerini temizlemek yerel ilerlemeyi de siler. Bu işlem tek başına bulut hesabını silmez. Hem bulut hem cihaz verilerini silmek istiyorsanız önce oyun içindeki hesap silme işleminin başarıyla tamamlandığını doğrulayın.</p>
       <p>
-        Oyuna erişemiyorsanız <a href="mailto:contact@networkbossgame.com?subject=Network%20Boss%20hesap%20silme%20talebi">Network Boss hesap ve veri silme talebini e-postayla gönderin</a>.
+        Oyuna erişemiyorsanız veya oyun içi silme tamamlanmıyorsa <a href="mailto:contact@networkbossgame.com?subject=Network%20Boss%20hesap%20silme%20talebi">Network Boss hesap ve veri silme talebini e-postayla gönderin</a>.
         Oyun içindeki görünen adınızı ve biliyorsanız oyuncu kimliğinizi yazın. Talebi işlemeden önce hesap sahipliğini doğrulamak için size e-postayla döneceğiz.
         Parolanızı, doğrulama kodunuzu veya ödeme bilgilerinizi paylaşmayın.
       </p>
 
-      <h2>4. Çocukların Gizliliği</h2>
+    <p>Unity Diagnostics kayıtları cihazdaki kurulum kimliğiyle ilişkilendirilir ve oyun içindeki hesap silme işleminin kapsamı dışındadır. Bu veriler için de aynı e-posta adresinden erişim veya silme talep edebilirsiniz.</p>
+    <p>Unity In-App Purchasing kayıtlarına ilişkin talepler için aynı e-posta adresini kullanabilirsiniz. Talep Unity’nin kendi amaçları için işlediği kayıtlarla ilgiliyse <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview#access--deletion-requests">Unity satın alma desteğine</a> doğrudan başvurabilirsiniz.</p>
+
+    <h2>4. Çocukların Gizliliği</h2>
       <p>
         Uygulama 13 yaş ve üzeri kullanıcılar için tasarlanmıştır ve 13 yaşın altındaki çocuklara yönelik değildir.
         Bilerek 13 yaşın altındaki çocuklardan kişisel veri toplanmaz.
@@ -121,8 +126,10 @@
       <h2>5. Üçüncü Taraf Hizmetleri</h2>
       <ul>
         <li>Google Play Services, Google Play Billing &amp; Google Play Games Services</li>
-        <li>Unity Ads / Unity LevelPlay</li>
-        <li>Unity Gaming Services (Authentication, Cloud Save, Cloud Diagnostics)</li>
+        <li>Unity LevelPlay, Unity Ad Quality, ironSource Ads ve Unity Ads</li>
+        <li>Unity Authentication ve Unity Cloud Save</li>
+        <li>Unity Diagnostics ve Unity In-App Purchasing</li>
+        <li>Cloudflare Workers (uygulama içi satın alma doğrulama hizmeti)</li>
       </ul>
 
       <h2>6. İletişim</h2>
@@ -135,7 +142,8 @@
 
     <section id="sec-en" class="hidden">
       <h1>Privacy Policy</h1>
-      <div class="updated">Last Updated: November 27, 2026</div>
+      <p><a href="#account-deletion">Request account and data deletion</a></p>
+      <div class="updated">Last Updated: December 22, 2026</div>
       <p>
         This Privacy Policy explains how <strong>Network Boss: Telecom Tycoon</strong> ("the App"), developed by
         <strong>Respecode</strong> ("the Developer"), processes user information.
@@ -143,10 +151,10 @@
 
       <h2>1. Information Processed</h2>
       <ul>
-        <li><strong>Advertising ID &amp; Device Information:</strong> To serve optional rewarded ads, enforce frequency caps, and measure ad delivery, third-party ad mediation/network providers (Unity LevelPlay / Unity Ads) may process your Advertising ID (AAID/GAID), IP address (approximate location), and device metadata. Users in the EEA and UK are asked for consent before personalized ads are served, and consent preferences can be changed at any time in the in-game Settings menu.</li>
-        <li><strong>Purchase History:</strong> Transaction identifiers and product IDs provided by Google Play are processed to deliver in-app purchases (Bit packs and company packs) and prevent duplicate delivery. Payment and billing details are handled directly by Google Play and are never collected or stored by the Developer.</li>
-        <li><strong>Cloud Save &amp; Account Information:</strong> When you use cloud save, your anonymous player ID (Unity Authentication), optionally linked Google Play Games account ID, and save game data (Unity Cloud Save) are stored to synchronize your progress.</li>
-        <li><strong>Crash Reports &amp; Diagnostics:</strong> Anonymous crash logs and technical diagnostics (Unity Cloud Diagnostics) may be collected to identify defects and improve stability.</li>
+        <li><strong>Rewarded Advertising Data:</strong> Unity LevelPlay, ironSource Ads, and Unity Ads may process your Advertising ID (AAID/GAID), IP address, approximate location, device information, ad interactions, and diagnostics. These data can be used to serve ads, enforce frequency caps, measure performance, and prevent fraud. On Android, your choice is passed to the ad provider when you first set your ad preference. Optional ads may still be offered if you decline personalization. You can change your choice in Settings.</li>
+        <li><strong>Purchase History:</strong> Google Play product and transaction information is processed to verify in-app purchases on our server, prevent duplicate delivery, restore permanent entitlements, and track refunds or cancellations. Our purchase verification service (Cloudflare Workers) processes only your verified Unity session, an opaque random account binding ID, an app installation ID, the product ID, the order ID, and a one-way cryptographic hash of the purchase token. Unity In-App Purchasing processes events during the purchase flow to operate the service and measure its performance. These events can include receipt information, device and installation details, and your Unity player ID when available. Unity may derive your approximate country from the connection's IP address. Google Play processes payments directly. The Developer does not collect or store your card details.</li>
+        <li><strong>Cloud Save &amp; Account Information:</strong> When the game starts online, it may create an anonymous game account through Unity Authentication or sign in to an existing account. Unity Authentication and Unity Cloud Save may process your player ID and IP address during sign-in and save synchronization. When Google Play Games linking is available, your Play Games player ID and display name may be processed to link and display your account. Cloud saves can include game progress, company details, permanent entitlements, and transaction identifiers for delivered purchases.</li>
+        <li><strong>Diagnostics:</strong> Unity Diagnostics may process an installation-specific ID, error logs, technical device information, and performance data to investigate crashes, errors, and freezes. Unity keeps personal data in this service for 90 days by default.</li>
         <li><strong>Local Save Data &amp; Preferences:</strong> Your game progress, language, audio, and notification preferences are stored locally on your device.</li>
       </ul>
 
@@ -158,19 +166,23 @@
         <li>Fixing crashes and improving app performance</li>
       </ul>
 
-      <h2>3. Account &amp; Data Deletion</h2>
+      <h2 id="account-deletion">3. Account &amp; Data Deletion</h2>
       <p>
-        You can permanently delete your cloud account and associated server data at any time from within the game via
-        <strong>Settings &rarr; Delete my account and data</strong>.
+        You can permanently delete your game account and cloud save from within the game via
+        <strong>Settings &rarr; Account &amp; Data &rarr; Delete</strong>.
+        Local progress stays on your device. This action leaves your Google account and Google Play order history intact.
       </p>
-
+      <p>The game deletes the cloud save and its transaction IDs first, then the Unity game account. If you lose the connection, retry deletion from the same device once you are online. Your local save, backups and preferences are stored separately on your device. Clearing Android app data also removes local progress. It does not delete the cloud account. To remove both, first confirm that account deletion in the game succeeded.</p>
       <p>
-        If you cannot access the game, <a href="mailto:contact@networkbossgame.com?subject=Network%20Boss%20account%20deletion%20request">email a Network Boss account and data deletion request</a>.
+        If you cannot access the game or finish deletion in the app, <a href="mailto:contact@networkbossgame.com?subject=Network%20Boss%20account%20deletion%20request">email a Network Boss account and data deletion request</a>.
         Include your in-game display name and your player ID if you know it. We will reply by email to verify account ownership before processing the request.
         Keep your password, verification codes, and payment details private.
       </p>
 
-      <h2>4. Children's Privacy</h2>
+    <p>Unity Diagnostics records are associated with your installation ID and are handled separately from in-game account deletion. You can use the same email address to request access to or deletion of these records.</p>
+    <p>Use the same email address for requests about Unity In-App Purchasing records. For records Unity processes for its own purposes, you can contact <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview#access--deletion-requests">Unity purchasing support</a> directly.</p>
+
+    <h2>4. Children's Privacy</h2>
       <p>
         The App is intended for users aged 13 and older and is not directed to children under 13.
         We do not knowingly collect personal data from children under 13.
@@ -179,8 +191,10 @@
       <h2>5. Third-Party Services</h2>
       <ul>
         <li>Google Play Services, Google Play Billing &amp; Google Play Games Services</li>
-        <li>Unity Ads / Unity LevelPlay</li>
-        <li>Unity Gaming Services (Authentication, Cloud Save, Cloud Diagnostics)</li>
+        <li>Unity LevelPlay, Unity Ad Quality, ironSource Ads, and Unity Ads</li>
+        <li>Unity Authentication and Unity Cloud Save</li>
+        <li>Unity Diagnostics and Unity In-App Purchasing</li>
+        <li>Cloudflare Workers (server-side in-app purchase verification)</li>
       </ul>
 
       <h2>6. Contact</h2>
@@ -200,9 +214,15 @@
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
       document.documentElement.lang = lang;
     }
-    if ((navigator.language || '').toLowerCase().startsWith('en')) {
-      setLang('en');
+    function openDeletionSection() {
+      const hash = location.hash;
+      if (hash !== '#hesap-silme' && hash !== '#account-deletion') return;
+      setLang(hash === '#hesap-silme' ? 'tr' : 'en');
+      document.getElementById(hash.slice(1)).scrollIntoView();
     }
+    setLang((navigator.language || '').toLowerCase().startsWith('en') ? 'en' : 'tr');
+    window.addEventListener('hashchange', openDeletionSection);
+    openDeletionSection();
   </script>
 </body>
 </html>
