@@ -15,13 +15,14 @@ const translations = {
         "nav.story": "Hikâye",
         "nav.fleet": "Filo",
         "nav.gallery": "Galeri",
-        "nav.preregister": "Ön Kayıt",
+        "nav.googleplay": "Google Play",
         
         // Hero Section
         "hero.badge": "⚡ KENDİ TELEKOM ŞİRKETİNİ KUR VE YÖNET",
         "hero.title": "Kendi Telekom İmparatorluğunu Sıfırdan Kur!",
         "hero.desc": "Aile evinin garajında paslı bir havya ve bakır kablolarla başla; fiber optik hatlar, 5G baz istasyonları ve devasa veri merkezleriyle tüm şehri birbirine bağla.",
         "hero.googleplay": "Google Play",
+        "hero.live": "Yayında",
         "hero.appstore": "App Store",
         "hero.steam": "Steam / PC",
         "hero.prereg_sub": "Çok Yakında",
@@ -430,13 +431,14 @@ const translations = {
         "nav.story": "Story",
         "nav.fleet": "Fleet",
         "nav.gallery": "Gallery",
-        "nav.preregister": "Pre-Register",
+        "nav.googleplay": "Google Play",
         
         // Hero Section
         "hero.badge": "BUILD AND MANAGE YOUR TELECOM COMPANY",
         "hero.title": "Build Your Telecom Empire from Scratch!",
         "hero.desc": "Start in the family garage with a soldering iron and copper cables; connect entire cities with fiber optics, 5G base stations, and massive data centers.",
         "hero.googleplay": "Google Play",
+        "hero.live": "Available Now",
         "hero.appstore": "App Store",
         "hero.steam": "Steam / PC",
         "hero.prereg_sub": "Coming Soon",
